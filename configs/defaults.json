@@ -4,7 +4,7 @@
   },
   "eks": {
     "cluster_name": "gitlab-eks-auto",
-    "version": "1.32"
+    "version": "1.33"
   },
   "iam": {
     "role_name": "gitlab-runner-role"
@@ -14,7 +14,7 @@
     "service_account": "gitlab-runner-sa",
     "url": "https://gitlab.com/",
     "concurrent_jobs": 10,
-    "chart_version": "0.55.0",
+    "chart_version": "0.80.1",
     "resources": {
       "limits": {
         "memory": "256Mi",
